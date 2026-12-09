@@ -1,20 +1,20 @@
 {
-  "name": "adrf",
-  "package": "adrf",
-  "version": "1.0.0",
-  "title": "مكتبة adrf — مكتبة adrf للغة APL للغة APL",
-  "description": "مكتبة adrf للغة APL. كلمات عربية للغة APL تلف حزمة adrf.",
-  "entry": "adrf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adrf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adrf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adrf"
+ "name": "adrf",
+ "package": "adrf",
+ "version": "1.0.0",
+ "title": "مكتبة adrf للغة APL",
+ "description": "مكتبة adrf للغة APL. كلمات عربية للغة APL تلف حزمة adrf.",
+ "entry": "adrf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adrf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adrf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adrf"
 }
